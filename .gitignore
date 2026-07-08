@@ -1,0 +1,10 @@
+cat > .gitignore << 'EOF'
+target/
+test-output/
+*.class
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+EOF
